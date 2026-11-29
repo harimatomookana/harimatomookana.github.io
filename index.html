@@ -64,6 +64,60 @@
       color: white;
     }
   </style>
+<style id="premium-design">
+  body {
+    letter-spacing: .025em;
+  }
+
+  h1, h2 {
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+    font-weight: 600 !important;
+    letter-spacing: .015em !important;
+  }
+
+  h3 {
+    letter-spacing: .025em;
+  }
+
+  .rounded-3xl {
+    border-radius: 8px !important;
+  }
+
+  .rounded-2xl {
+    border-radius: 6px !important;
+  }
+
+  .shadow-soft {
+    box-shadow: 0 8px 32px rgba(23,33,27,.06) !important;
+  }
+
+  section[id] {
+    scroll-margin-top: 90px;
+  }
+
+  header {
+    box-shadow: none !important;
+  }
+
+  a, button {
+    transition: background-color .25s ease, color .25s ease, transform .25s ease;
+  }
+
+  @media (max-width: 767px) {
+    footer {
+      padding-bottom: 100px !important;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    * {
+      transition: none !important;
+    }
+  }
+</style>
 </head>
 
 
@@ -169,208 +223,216 @@ HEADER
 <!-- ==================================================
 SEASON NEWS
 ================================================== -->
+<section id="winter-holiday" class="border-b border-[#D8D5CA] bg-[#F7F4EE] py-12 md:py-20">
 
-<section class="border-b border-[#DED8CA] bg-[#F7F4EE] py-12 md:py-16">
+  <div class="mx-auto max-w-7xl px-6 md:px-10">
 
-  <div class="mx-auto max-w-5xl px-6 md:px-8">
+    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#D8D5CA] pb-5">
+      <span class="text-sm font-semibold tracking-widest text-forest">THINK SPACE</span>
+      <span class="text-xs tracking-widest text-[#987744]">WINTER EDITION / 2026–2027</span>
+    </div>
 
-    <div class="text-center">
+    <div class="grid items-center gap-10 py-10 lg:grid-cols-2 lg:gap-16 lg:py-14">
 
-      <p class="text-xs font-bold tracking-[0.25em] text-[#987744]">
-        WINTER HOLIDAY 2026–2027
-      </p>
-
-      <h2 class="mt-4 text-3xl font-black leading-tight text-forest md:text-5xl">
-        年末年始も、<br class="sm:hidden">集中できる場所を。
-      </h2>
-
-      <p class="mt-4 text-sm leading-7 text-black/60 md:text-base">
-        Think Spaceは年末年始も休まず開館いたします。
-      </p>
-
-      <div class="mx-auto mt-8 max-w-lg border-y border-[#DED8CA] py-6">
-
-        <p class="text-xs font-bold tracking-[0.2em] text-[#987744]">
-          SPECIAL OPENING HOURS
+      <div>
+        <p class="mb-5 text-xs font-semibold tracking-[0.2em] text-[#987744]">
+          OPEN THROUGHOUT THE HOLIDAYS
         </p>
 
-        <p class="mt-3 text-4xl font-black tracking-tight text-forest md:text-6xl">
-          12.29 — 1.3
+        <h2 class="text-4xl font-semibold leading-tight tracking-tight text-forest md:text-5xl lg:text-6xl">
+          年末年始も、<br>
+          休まず営業。
+        </h2>
+
+        <p class="mt-5 text-sm leading-8 text-black/60 md:text-base">
+          一年の終わりも、始まりも。<br>
+          自分を磨く時間を。
         </p>
 
-        <p class="mt-2 text-sm text-black/50">
-          2026年12月29日（火）〜2027年1月3日（日）
-        </p>
+        <div class="mt-8 border-y border-[#D8D5CA] py-6">
 
-        <p class="mt-4 text-3xl font-black text-forest">
-          8:00 – 20:00
-        </p>
+          <p class="text-xs tracking-widest text-[#987744]">
+            SPECIAL OPENING HOURS
+          </p>
 
+          <p class="mt-3 text-4xl font-medium tracking-tight text-forest md:text-5xl">
+            12.29 — 01.03
+          </p>
+
+          <p class="mt-3 text-sm text-black/60">
+            2026年12月29日（火）〜2027年1月3日（日）
+          </p>
+
+          <p class="mt-4 text-3xl font-medium text-forest">
+            8:00 – 20:00
+          </p>
+
+        </div>
       </div>
+
+      <figure>
+        <img src="images/winter-study.jpg"
+             alt="冬の勉強風景"
+             class="aspect-[5/4] w-full rounded-lg object-cover">
+        <figcaption class="mt-2 text-right text-xs text-black/40">
+          イメージ画像
+        </figcaption>
+      </figure>
 
     </div>
 
-    <figure class="mt-10 overflow-hidden rounded-3xl shadow-soft"><img src="images/winter-study.jpg" alt="年末年始の勉強風景" class="w-full h-auto object-cover"><figcaption class="px-4 py-2 text-right text-xs text-black/50">イメージ画像</figcaption></figure>
-    <div class="mt-8 grid gap-4 md:grid-cols-2">
+    <div class="grid gap-px border border-[#D8D5CA] bg-[#D8D5CA] md:grid-cols-2">
 
-      <article class="rounded-3xl border border-[#E4DFD4] bg-white p-7 shadow-soft">
+      <article class="bg-white p-7 md:p-10">
 
-        <p class="text-xs font-bold tracking-[0.2em] text-[#987744]">
-          HOLIDAY DROP IN
+        <p class="text-xs font-semibold tracking-widest text-[#987744]">
+          01 / DROP IN
         </p>
 
-        <h3 class="mt-3 text-xl font-black text-forest">
+        <h3 class="mt-4 text-xl font-bold text-forest">
           年末年始スポット利用
         </h3>
 
-        <p class="mt-5">
-          <span class="text-5xl font-black tracking-tight text-forest">
-            ¥1,600
-          </span>
+        <p class="mt-6 text-5xl font-medium tracking-tight text-forest">
+          ¥1,600
           <span class="text-sm text-black/50"> / 日</span>
         </p>
 
-        <p class="mt-4 text-sm leading-7 text-black/55">
+        <p class="mt-4 text-sm leading-7 text-black/60">
           12月29日〜1月3日の特別料金です。<br>
           営業時間内で1日ご利用いただけます。
         </p>
 
+        <div class="mt-7 border border-[#B5BFB3] bg-[#F1F5F0] px-5 py-4 text-center">
+
+          <p class="text-xs tracking-widest text-forest/60">
+            RESERVATIONS OPEN
+          </p>
+
+          <p class="mt-2 text-lg font-bold text-forest">
+            12月1日（火）より受付開始
+          </p>
+
+        </div>
+
       </article>
 
-      <article class="rounded-3xl bg-forest p-7 text-white shadow-soft">
+      <article class="bg-white p-7 md:p-10">
 
-        <p class="text-xs font-bold tracking-[0.2em] text-[#D9C49B]">
-          HOLIDAY MEMBERSHIP
+        <p class="text-xs font-semibold tracking-widest text-[#987744]">
+          02 / MEMBERSHIP
         </p>
 
-        <h3 class="mt-3 text-xl font-black">
-          月額会員限定オプション
+        <h3 class="mt-4 text-xl font-bold text-forest">
+          月額会員向け特別利用オプション
         </h3>
 
-        <p class="mt-5">
-          <span class="text-5xl font-black tracking-tight">
-            ＋¥1,000
-          </span>
+        <div class="mt-6 flex items-center justify-between gap-3 border-b border-black/10 pb-5">
+
+          <div>
+            <p class="font-bold text-forest">12月会員・年末利用</p>
+            <p class="mt-1 text-sm text-black/50">12月29日〜31日</p>
+          </div>
+
+          <p class="whitespace-nowrap text-2xl font-medium text-forest">
+            +¥1,000
+          </p>
+
+        </div>
+
+        <div class="flex items-center justify-between gap-3 border-b border-black/10 py-5">
+
+          <div>
+            <p class="font-bold text-forest">1月会員・年始利用</p>
+            <p class="mt-1 text-sm text-black/50">1月1日〜3日</p>
+          </div>
+
+          <p class="whitespace-nowrap text-2xl font-medium text-forest">
+            +¥1,000
+          </p>
+
+        </div>
+
+        <p class="mt-4 text-xs leading-6 text-black/50">
+          対象：フルタイム・土日祝・平日夜＋土日祝プラン
         </p>
 
-        <p class="mt-4 text-sm leading-7 text-white/70">
-          年末・年始それぞれ3日間の利用が可能。<br>
-          ご希望の方のみ追加料金でご利用いただけます。
-        </p>
+        <div class="mt-5 bg-[#E9EFEA] p-5">
+
+          <p class="text-sm font-bold leading-7 text-forest">
+            年末年始をご利用されない場合は、通常の月額料金でご契約いただけます。
+          </p>
+
+          <p class="mt-2 text-xs leading-6 text-black/60">
+            特別利用オプションへの加入は任意です。
+          </p>
+
+        </div>
 
       </article>
 
     </div>
 
-    <div class="mt-4 rounded-3xl border border-[#E4DFD4] bg-white p-6 md:p-8">
+    <div class="mt-8 border-b border-[#D8D5CA] pb-8">
 
-      <div class="grid gap-6 md:grid-cols-2">
+      <p class="mb-5 text-sm font-bold text-forest">
+        特別利用オプション付き月額料金
+      </p>
 
-        <div>
+      <div class="overflow-x-auto">
 
-          <p class="text-xs font-bold tracking-[0.15em] text-[#987744]">
-            DECEMBER 2026
-          </p>
+        <table class="w-full text-left text-sm">
 
-          <h3 class="mt-2 text-xl font-black text-forest">
-            12月会員・年末利用
-          </h3>
+          <thead class="border-b border-[#D8D5CA] text-black/50">
+            <tr>
+              <th class="px-2 py-3 font-medium">プラン</th>
+              <th class="px-2 py-3 text-right font-medium">通常料金</th>
+              <th class="px-2 py-3 text-right font-medium">オプション付き</th>
+            </tr>
+          </thead>
 
-          <p class="mt-2 text-sm text-black/60">
-            12月29日〜12月31日
-          </p>
+          <tbody class="text-forest">
 
-          <p class="mt-3 text-2xl font-black text-forest">
-            ＋¥1,000
-          </p>
+            <tr class="border-b border-[#D8D5CA]">
+              <td class="px-2 py-4">フルタイム</td>
+              <td class="px-2 py-4 text-right">¥15,000</td>
+              <td class="px-2 py-4 text-right font-bold">¥16,000</td>
+            </tr>
 
-          <div class="mt-4 space-y-2 border-t border-black/10 pt-4 text-sm">
+            <tr class="border-b border-[#D8D5CA]">
+              <td class="px-2 py-4">土日祝</td>
+              <td class="px-2 py-4 text-right">¥9,800</td>
+              <td class="px-2 py-4 text-right font-bold">¥10,800</td>
+            </tr>
 
-            <p class="flex justify-between gap-2">
-              <span>フルタイム</span>
-              <strong>¥16,000</strong>
-            </p>
+            <tr>
+              <td class="px-2 py-4">平日夜＋土日祝</td>
+              <td class="px-2 py-4 text-right">¥12,800</td>
+              <td class="px-2 py-4 text-right font-bold">¥13,800</td>
+            </tr>
 
-            <p class="flex justify-between gap-2">
-              <span>土日祝</span>
-              <strong>¥10,800</strong>
-            </p>
+          </tbody>
 
-            <p class="flex justify-between gap-2">
-              <span>平日夜＋土日祝</span>
-              <strong>¥13,800</strong>
-            </p>
-
-          </div>
-
-        </div>
-
-        <div class="border-t border-black/10 pt-6 md:border-l md:border-t-0 md:pl-6 md:pt-0">
-
-          <p class="text-xs font-bold tracking-[0.15em] text-[#987744]">
-            JANUARY 2027
-          </p>
-
-          <h3 class="mt-2 text-xl font-black text-forest">
-            1月会員・年始利用
-          </h3>
-
-          <p class="mt-2 text-sm text-black/60">
-            1月1日〜1月3日
-          </p>
-
-          <p class="mt-3 text-2xl font-black text-forest">
-            ＋¥1,000
-          </p>
-
-          <div class="mt-4 space-y-2 border-t border-black/10 pt-4 text-sm">
-
-            <p class="flex justify-between gap-2">
-              <span>フルタイム</span>
-              <strong>¥16,000</strong>
-            </p>
-
-            <p class="flex justify-between gap-2">
-              <span>土日祝</span>
-              <strong>¥10,800</strong>
-            </p>
-
-            <p class="flex justify-between gap-2">
-              <span>平日夜＋土日祝</span>
-              <strong>¥13,800</strong>
-            </p>
-
-          </div>
-
-        </div>
+        </table>
 
       </div>
 
-      <div class="mt-6 border-t border-black/10 pt-5 text-xs leading-7 text-black/55">
-
-        <p>※ 年末・年始利用オプションは任意です。</p>
-        <p>※ 上記の月額料金はオプション料金を含んだ金額です。</p>
-        <p>※ 特別営業期間の利用についてはLINEにてお問い合わせください。</p>
-        <p>※ 12月28日までは通常営業、1月4日から通常営業となります。</p>
-
-      </div>
+      <p class="mt-4 text-xs leading-6 text-black/50">
+        ※ 12月・1月それぞれの月額料金です。<br>
+        ※ 特別営業期間は通常の月額プランの利用対象外となります。<br>
+        ※ 12月28日までは通常営業、1月4日から通常営業となります。
+      </p>
 
     </div>
 
-    <div class="mt-9 text-center">
+    <div class="mt-8 text-center">
 
-      <p class="text-sm leading-7 text-black/60">
-        受験勉強、資格試験対策、年末年始の自己研鑽に。<br>
-        皆さまのご利用をお待ちしております。
-      </p>
-
-      <a
-        href="https://lin.ee/364w1HL"
-        target="_blank"
-        rel="noopener"
-        class="mt-6 inline-flex items-center justify-center rounded-full bg-forest px-9 py-4 text-sm font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-ink"
-      >
-        LINEで利用を申し込む
+      <a href="https://lin.ee/364w1HL"
+         target="_blank"
+         rel="noopener"
+         class="inline-flex items-center justify-center gap-10 bg-forest px-8 py-5 text-sm font-semibold text-white transition hover:bg-ink">
+        LINEでお申し込み・お問い合わせ
+        <span>↗</span>
       </a>
 
     </div>
